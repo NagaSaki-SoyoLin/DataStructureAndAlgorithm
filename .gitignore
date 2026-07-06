@@ -1,0 +1,8 @@
+# IDE
+.idea/
+
+# Build output
+cmake-build-debug/
+
+# Compiled executables
+*.exe
